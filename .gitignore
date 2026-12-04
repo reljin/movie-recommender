@@ -1,0 +1,24 @@
+# Environment files (keep .env.example templates tracked)
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
